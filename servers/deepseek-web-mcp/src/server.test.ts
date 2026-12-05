@@ -101,6 +101,7 @@ await describe('deepseek-web-mcp server', async () => {
             title: 'Web Search',
             annotations: {
               readOnlyHint: true,
+              destructiveHint: false,
               idempotentHint: false,
               openWorldHint: true,
             },
@@ -110,6 +111,7 @@ await describe('deepseek-web-mcp server', async () => {
             title: 'Web Page Fetch',
             annotations: {
               readOnlyHint: true,
+              destructiveHint: false,
               idempotentHint: false,
               openWorldHint: true,
             },

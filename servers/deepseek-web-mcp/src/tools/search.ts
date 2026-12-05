@@ -429,6 +429,7 @@ export function registerSearchTool(
       },
       annotations: {
         readOnlyHint: true,
+        destructiveHint: false,
         idempotentHint: false,
         openWorldHint: true,
       },

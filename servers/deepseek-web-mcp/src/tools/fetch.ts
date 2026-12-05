@@ -156,6 +156,7 @@ export function registerFetchTool(
       },
       annotations: {
         readOnlyHint: true,
+        destructiveHint: false,
         idempotentHint: false,
         openWorldHint: true,
       },
